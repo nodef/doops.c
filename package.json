@@ -1,0 +1,22 @@
+{
+  "name": "doops.c",
+  "version": "1.2020.1",
+  "description": "Single C file event loop; Eduard Suica (2019).",
+  "keywords": [
+    "c",
+    "library",
+    "file",
+    "event",
+    "loop"
+  ],
+  "homepage": "https://github.com/nodef/doops.c#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/doops.c/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/doops.c.git"
+  },
+  "license": "UNLICENSED",
+  "main": "doops.h"
+}
